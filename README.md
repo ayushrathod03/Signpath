@@ -25,6 +25,16 @@ The models are saved in the `models/` folder.
 ## Run
 Double-click `start.bat`. The browser opens at http://127.0.0.1:8001. A webcam is required.
 
+## Online version
+`docs/` is a version of SignPath that runs entirely in the visitor's browser, published with GitHub Pages. The camera picture never leaves the visitor's device, and no server is needed.
+
+- `docs/recognizer.js` is a port of the recognition code in `app/`. Change both together.
+- `docs/models/` holds small versions of the trained models. To make them again after training, double-click `prepare_online_models.bat`.
+- Dataset photos and videos are not published. The online version shows drawings and written descriptions instead, and has no "Record my version".
+- `docs/vendor/mediapipe/` is Google's MediaPipe (Apache License 2.0).
+
+To try it on your computer, run `python -m http.server 8080 --directory docs` and open http://localhost:8080.
+
 ## Project layout
 - `app/` is the Python backend (server and word sign logic)
 - `web/` is the frontend (HTML, CSS and JavaScript)
