@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+data/word_cache*/
+data/*_folder.txt
+data/my_word_samples.json

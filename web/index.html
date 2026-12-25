@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignPath – Learn Sign Language Letters and Word Signs</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/"><span class="brand-mark">🧭</span><span>Sign<span class="brand-accent">Path</span></span><span class="brand-tag">learn sign language letters &amp; word signs</span></a>
+    <nav>
+      <a href="#/letters">Letters</a>
+      <a href="#/words">Word signs</a>
+      <a href="#/spell">Spell a word</a>
+      <a href="#/quiz">Test yourself</a>
+      <a href="#/setup">Setup</a>
+    </nav>
+  </header>
+  <main id="view"></main>
+  <div id="camera-panel" class="card camera-card hidden">
+    <div class="status-row">
+      <span id="chip-camera" class="chip off">Camera off</span>
+      <span id="chip-hand" class="chip off">No hand</span>
+    </div>
+    <div class="video-wrap">
+      <img id="video" alt="Live camera">
+      <div id="video-msg" class="video-msg">Starting camera…</div>
+    </div>
+    <p id="live-hint" class="hint" style="margin:10px 0 0"></p>
+  </div>
+  <footer class="foot">SignPath is a learning prototype. Letter checks use a model trained on the Kaggle Alphabet dataset photos; word checks use a model trained on Microsoft Citizen dataset videos. Both can make mistakes.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
